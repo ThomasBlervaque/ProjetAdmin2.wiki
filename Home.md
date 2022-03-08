@@ -4,7 +4,10 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 ## Informations sur le groupe
 
-* Membres du groupe
+* ### Membres du groupe:
+  * Blervaque Thomas
+  * Lacroix Harold
+  * Biermez Nicolas
 * Lien vers le Docker Hub
 
 ## Répartition des tâches
